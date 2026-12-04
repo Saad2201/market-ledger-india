@@ -891,3 +891,6 @@ trade_date,dataset,status,url,bytes,sha256,saved_file,fetched_at_ist,note
 2026-12-05,cm_udiff,blocked,https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261205_F_0000.csv.zip,0,,,2026-12-05T03:40:24+05:30,NSE returned an HTML page instead of the report
 2026-12-05,fo_udiff,blocked,https://nsearchives.nseindia.com/content/fo/BhavCopy_NSE_FO_0_0_0_20261205_F_0000.csv.zip,0,,,2026-12-05T03:40:25+05:30,NSE returned an HTML page instead of the report
 2026-12-05,cm_security_delivery,blocked,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_05122026.csv,0,,,2026-12-05T03:40:26+05:30,NSE returned an HTML page instead of the report
+2026-12-05,cm_udiff,blocked,https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261205_F_0000.csv.zip,0,,,2026-12-05T05:26:27+05:30,NSE returned an HTML page instead of the report
+2026-12-05,fo_udiff,blocked,https://nsearchives.nseindia.com/content/fo/BhavCopy_NSE_FO_0_0_0_20261205_F_0000.csv.zip,0,,,2026-12-05T05:26:29+05:30,NSE returned an HTML page instead of the report
+2026-12-05,cm_security_delivery,blocked,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_05122026.csv,0,,,2026-12-05T05:26:30+05:30,NSE returned an HTML page instead of the report
