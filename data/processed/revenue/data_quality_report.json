@@ -1,11 +1,11 @@
 {
-  "assessment_date": "2026-12-09T02:38:48",
-  "total_canonical_trading_dates": 171,
+  "assessment_date": "2026-12-10T05:15:26",
+  "total_canonical_trading_dates": 172,
   "start_date": "2026-04-01",
-  "end_date": "2026-12-08",
+  "end_date": "2026-12-09",
   "exchange_parity": {
-    "nse_days_available": 171,
-    "bse_days_available": 171,
+    "nse_days_available": 172,
+    "bse_days_available": 172,
     "date_parity_percentage": 100.0,
     "missing_exchange_dates": []
   },
@@ -33,14 +33,14 @@
     "status": "VERIFIED"
   },
   "summary_totals_cr": {
-    "market_turnover_cr": 61654022.614,
-    "central_gov_stt_cr": 43613.9643,
-    "state_gov_stamp_duty_cr": 2846.0712,
-    "gst_revenue_cr": 1146.8338,
-    "total_government_tax_revenue_cr": 47606.8693,
-    "sebi_regulatory_fees_cr": 61.6533,
-    "total_statutory_revenue_cr": 47668.5226,
-    "non_government_charges_cr": 6309.6436
+    "market_turnover_cr": 61958665.4388,
+    "central_gov_stt_cr": 43861.6916,
+    "state_gov_stamp_duty_cr": 2861.5775,
+    "gst_revenue_cr": 1153.6745,
+    "total_government_tax_revenue_cr": 47876.9436,
+    "sebi_regulatory_fees_cr": 61.9579,
+    "total_statutory_revenue_cr": 47938.9015,
+    "non_government_charges_cr": 6347.3429
   },
   "confidence_level": "HIGH_CONFIDENCE_VERIFIED",
   "official_disclaimer": "Estimated statutory revenue calculated from official exchange BhavCopy, Gross Delivery, and Derivatives summaries using date-effective statutory tax rates. These are deterministic quantitative estimates and must not be construed as actual government Treasury receipts."

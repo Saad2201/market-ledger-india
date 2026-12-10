@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-09T02:38:40.147449",
-  "total_checks": 759,
-  "checks_passed": 757,
+  "generated_at": "2026-12-10T05:15:19.422960",
+  "total_checks": 763,
+  "checks_passed": 761,
   "checks_flagged": 2,
   "pass_rate_pct": 99.74,
-  "total_trading_dates_reconciled": 171,
+  "total_trading_dates_reconciled": 172,
   "total_non_trading_dates_reconciled": 71,
   "special_sessions_verified": [
     "2026-11-08 (Diwali Muhurat Trading)"
