@@ -906,3 +906,12 @@ date,dataset,status,url,bytes,fetched_at
 2026-12-12,cm_bhav,missing,https://www.bseindia.com/download/BhavCopy/Equity/BhavCopy_BSE_CM_0_0_0_20261212_F_0000.CSV,0,2026-12-12T14:16:02+05:30
 2026-12-12,fo_summary,missing,https://www.bseindia.com/download/BhavCopy/Derivative/MS_20261212-01.csv,0,2026-12-12T14:16:04+05:30
 2026-12-12,delivery,missing,https://www.bseindia.com/BSEDATA/gross/2026/SCBSEALL1212.zip,0,2026-12-12T14:16:06+05:30
+2026-12-13,cm_bhav,missing,https://www.bseindia.com/download/BhavCopy/Equity/BhavCopy_BSE_CM_0_0_0_20261213_F_0000.CSV,0,2026-12-15T17:10:52+05:30
+2026-12-13,fo_summary,missing,https://www.bseindia.com/download/BhavCopy/Derivative/MS_20261213-01.csv,0,2026-12-15T17:10:54+05:30
+2026-12-13,delivery,missing,https://www.bseindia.com/BSEDATA/gross/2026/SCBSEALL1312.zip,0,2026-12-15T17:10:56+05:30
+2026-12-14,cm_bhav,ok,https://www.bseindia.com/download/BhavCopy/Equity/BhavCopy_BSE_CM_0_0_0_20261214_F_0000.CSV,893115,2026-12-15T17:10:58+05:30
+2026-12-14,fo_summary,ok,https://www.bseindia.com/download/BhavCopy/Derivative/MS_20261214-01.csv,144400,2026-12-15T17:11:00+05:30
+2026-12-14,delivery,ok,https://www.bseindia.com/BSEDATA/gross/2026/SCBSEALL1412.zip,103953,2026-12-15T17:11:03+05:30
+2026-12-15,cm_bhav,ok,https://www.bseindia.com/download/BhavCopy/Equity/BhavCopy_BSE_CM_0_0_0_20261215_F_0000.CSV,867827,2026-12-15T17:11:05+05:30
+2026-12-15,fo_summary,missing,https://www.bseindia.com/download/BhavCopy/Derivative/MS_20261215-01.csv,0,2026-12-15T17:11:08+05:30
+2026-12-15,delivery,missing,https://www.bseindia.com/BSEDATA/gross/2026/SCBSEALL1512.zip,0,2026-12-15T17:11:10+05:30
