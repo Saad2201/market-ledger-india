@@ -701,8 +701,8 @@ trade_date,dataset,field,calculated_value,official_report_value,difference,diffe
 2026-12-11,FO_STO,call_put_premium_additivity,8261.8636,8261.8636,0.0000,0.000000%,Rupees Crore,VERIFIED,FO UDiFF CE/PE Premium Partition,Exact mathematical partition between Call and Put options.
 2026-12-14,FO_IDO,call_put_premium_additivity,66121.6177,66121.6177,0.0000,0.000000%,Rupees Crore,VERIFIED,FO UDiFF CE/PE Premium Partition,Exact mathematical partition between Call and Put options.
 2026-12-14,FO_STO,call_put_premium_additivity,7131.0571,7131.0571,0.0000,0.000000%,Rupees Crore,VERIFIED,FO UDiFF CE/PE Premium Partition,Exact mathematical partition between Call and Put options.
-2026-12-15,FO_IDO,call_put_premium_additivity,0.0,0.0,0.0,0.000000%,Rupees Crore,VERIFIED,FO UDiFF CE/PE Premium Partition,Exact mathematical partition between Call and Put options.
-2026-12-15,FO_STO,call_put_premium_additivity,0.0,0.0,0.0,0.000000%,Rupees Crore,VERIFIED,FO UDiFF CE/PE Premium Partition,Exact mathematical partition between Call and Put options.
+2026-12-15,FO_IDO,call_put_premium_additivity,83178.4036,83178.4037,-0.0001,0.000000%,Rupees Crore,VERIFIED,FO UDiFF CE/PE Premium Partition,Exact mathematical partition between Call and Put options.
+2026-12-15,FO_STO,call_put_premium_additivity,6803.0192,6803.0192,0.0000,0.000000%,Rupees Crore,VERIFIED,FO UDiFF CE/PE Premium Partition,Exact mathematical partition between Call and Put options.
 2026-04-01,FO_IDF,Index futures turnover,34738.4858,34738.485796,0.000004,0.000000%,Rupees Crore,VERIFIED,market-ledger_all_2026-04-01_2026-04-01.csv,100% exact match against verified baseline prototype.
 2026-04-01,FO_STF,Stock futures turnover,84220.0584,84220.058437,-0.000037,0.000000%,Rupees Crore,VERIFIED,market-ledger_all_2026-04-01_2026-04-01.csv,100% exact match against verified baseline prototype.
 2026-04-01,FO_IDO,Index options premium turnover,52771.1661,52771.166088,0.000012,0.000000%,Rupees Crore,VERIFIED,market-ledger_all_2026-04-01_2026-04-01.csv,100% exact match against verified baseline prototype.
