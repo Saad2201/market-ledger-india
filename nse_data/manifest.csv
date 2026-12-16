@@ -977,3 +977,8 @@ trade_date,dataset,status,url,bytes,sha256,saved_file,fetched_at_ist,note
 2026-12-16,cm_udiff,missing,https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261216_F_0000.csv.zip,0,,,2026-12-16T12:40:10+05:30,HTTP 404 (text/html;charset=UTF-8)
 2026-12-16,fo_udiff,missing,https://nsearchives.nseindia.com/content/fo/BhavCopy_NSE_FO_0_0_0_20261216_F_0000.csv.zip,0,,,2026-12-16T12:40:11+05:30,HTTP 404 (text/html;charset=UTF-8)
 2026-12-16,cm_security_delivery,missing,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_16122026.csv,0,,,2026-12-16T12:40:12+05:30,HTTP 404 (text/html;charset=UTF-8)
+2026-12-13,cm_udiff,missing,https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261213_F_0000.csv.zip,0,,,2026-12-16T13:34:45+05:30,HTTP 404 (text/html;charset=UTF-8)
+2026-12-13,fo_udiff,missing,https://nsearchives.nseindia.com/content/fo/BhavCopy_NSE_FO_0_0_0_20261213_F_0000.csv.zip,0,,,2026-12-16T13:34:46+05:30,HTTP 404 (text/html;charset=UTF-8)
+2026-12-16,cm_udiff,missing,https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261216_F_0000.csv.zip,0,,,2026-12-16T13:34:47+05:30,HTTP 404 (text/html;charset=UTF-8)
+2026-12-16,fo_udiff,missing,https://nsearchives.nseindia.com/content/fo/BhavCopy_NSE_FO_0_0_0_20261216_F_0000.csv.zip,0,,,2026-12-16T13:34:49+05:30,HTTP 404 (text/html;charset=UTF-8)
+2026-12-16,cm_security_delivery,missing,https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_16122026.csv,0,,,2026-12-16T13:34:50+05:30,HTTP 404 (text/html;charset=UTF-8)
