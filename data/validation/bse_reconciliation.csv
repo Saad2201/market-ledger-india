@@ -183,6 +183,7 @@ trade_date,dataset,field,calculated_value,official_report_value,difference,diffe
 2026-12-23,BSE_CM_TURNOVER,total_market_turnover_crore,8899.4197,8899.4197,0.0000,0.0000%,Rupees Crore,VERIFIED,BSE CM BhavCopy vs Gross Delivery (SCBSEALL),Reconciled to 0.0000% variance against official gross delivery report.
 2026-12-24,BSE_CM_TURNOVER,total_market_turnover_crore,8963.0532,8963.0532,0.0000,0.0000%,Rupees Crore,VERIFIED,BSE CM BhavCopy vs Gross Delivery (SCBSEALL),Reconciled to 0.0000% variance against official gross delivery report.
 2026-12-28,BSE_CM_TURNOVER,total_market_turnover_crore,7111.8881,7111.8881,0.0000,0.0000%,Rupees Crore,VERIFIED,BSE CM BhavCopy vs Gross Delivery (SCBSEALL),Reconciled to 0.0000% variance against official gross delivery report.
+2026-12-29,BSE_CM_TURNOVER,total_market_turnover_crore,7027.3607,7027.3607,0.0000,0.0000%,Rupees Crore,VERIFIED,BSE CM BhavCopy vs Gross Delivery (SCBSEALL),Reconciled to 0.0000% variance against official gross delivery report.
 2026-04-01,BSE_CM_VOLUME,traded_shares_volume,1037088361,1037088361,0,0.0000%,Shares,VERIFIED,BSE CM BhavCopy vs Gross Delivery (SCBSEALL),Traded share volume variance is 0.0000%.
 2026-04-02,BSE_CM_VOLUME,traded_shares_volume,907679072,907679072,0,0.0000%,Shares,VERIFIED,BSE CM BhavCopy vs Gross Delivery (SCBSEALL),Traded share volume variance is 0.0000%.
 2026-04-06,BSE_CM_VOLUME,traded_shares_volume,964191418,964191418,0,0.0000%,Shares,VERIFIED,BSE CM BhavCopy vs Gross Delivery (SCBSEALL),Traded share volume variance is 0.0000%.
@@ -367,6 +368,7 @@ trade_date,dataset,field,calculated_value,official_report_value,difference,diffe
 2026-12-23,BSE_CM_VOLUME,traded_shares_volume,483519893,483519893,0,0.0000%,Shares,VERIFIED,BSE CM BhavCopy vs Gross Delivery (SCBSEALL),Traded share volume variance is 0.0000%.
 2026-12-24,BSE_CM_VOLUME,traded_shares_volume,490801137,490801137,0,0.0000%,Shares,VERIFIED,BSE CM BhavCopy vs Gross Delivery (SCBSEALL),Traded share volume variance is 0.0000%.
 2026-12-28,BSE_CM_VOLUME,traded_shares_volume,504513723,504513723,0,0.0000%,Shares,VERIFIED,BSE CM BhavCopy vs Gross Delivery (SCBSEALL),Traded share volume variance is 0.0000%.
+2026-12-29,BSE_CM_VOLUME,traded_shares_volume,448795480,448795480,0,0.0000%,Shares,VERIFIED,BSE CM BhavCopy vs Gross Delivery (SCBSEALL),Traded share volume variance is 0.0000%.
 2026-04-01,BSE_FO_IO,call_put_premium_additivity,43456.7329,43456.733,-0.0001,0.000000%,Rupees Crore,VERIFIED,BSE MS_<date>-01 Market Summary CE/PE Partition,Exact mathematical additivity between Call and Put option premiums.
 2026-04-01,BSE_FO_SO,call_put_premium_additivity,0.0035,0.0035,0.0000,0.000000%,Rupees Crore,VERIFIED,BSE MS_<date>-01 Market Summary CE/PE Partition,Exact mathematical additivity between Call and Put option premiums.
 2026-04-02,BSE_FO_IO,call_put_premium_additivity,85211.3538,85211.3538,0.0000,0.000000%,Rupees Crore,VERIFIED,BSE MS_<date>-01 Market Summary CE/PE Partition,Exact mathematical additivity between Call and Put option premiums.
@@ -735,6 +737,8 @@ trade_date,dataset,field,calculated_value,official_report_value,difference,diffe
 2026-12-24,BSE_FO_SO,call_put_premium_additivity,0.0031,0.0031,0.0000,0.000000%,Rupees Crore,VERIFIED,BSE MS_<date>-01 Market Summary CE/PE Partition,Exact mathematical additivity between Call and Put option premiums.
 2026-12-28,BSE_FO_IO,call_put_premium_additivity,9376.4008,9376.4008,0.0000,0.000000%,Rupees Crore,VERIFIED,BSE MS_<date>-01 Market Summary CE/PE Partition,Exact mathematical additivity between Call and Put option premiums.
 2026-12-28,BSE_FO_SO,call_put_premium_additivity,0.0014,0.0014,0.0000,0.000000%,Rupees Crore,VERIFIED,BSE MS_<date>-01 Market Summary CE/PE Partition,Exact mathematical additivity between Call and Put option premiums.
+2026-12-29,BSE_FO_IO,call_put_premium_additivity,9628.824,9628.8240,0.0000,0.000000%,Rupees Crore,VERIFIED,BSE MS_<date>-01 Market Summary CE/PE Partition,Exact mathematical additivity between Call and Put option premiums.
+2026-12-29,BSE_FO_SO,call_put_premium_additivity,0.0021,0.0021,0.0000,0.000000%,Rupees Crore,VERIFIED,BSE MS_<date>-01 Market Summary CE/PE Partition,Exact mathematical additivity between Call and Put option premiums.
 2026-04-03,CALENDAR,trading_status,NO_TRADING,Official Holiday: Good Friday,0,0.0000%,Calendar Date,VERIFIED,BSE Holiday Calendar 2026,Confirmed exchange closure for Good Friday.
 2026-04-04,CALENDAR,trading_status,NO_TRADING,Standard Weekend (Saturday),0,0.0000%,Calendar Date,VERIFIED,BSE Holiday Calendar 2026,Valid non-trading weekend session.
 2026-04-05,CALENDAR,trading_status,NO_TRADING,Standard Weekend (Sunday),0,0.0000%,Calendar Date,VERIFIED,BSE Holiday Calendar 2026,Valid non-trading weekend session.
